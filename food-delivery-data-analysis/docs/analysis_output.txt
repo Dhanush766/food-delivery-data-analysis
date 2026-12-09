@@ -1,0 +1,88 @@
+=== KPIs ===
+Total orders: 5000
+Delivered orders: 4570
+Total revenue (INR): 1829116
+Avg order value (INR): 373.3
+Avg delivery time (min): 33.5
+Avg rating: 3.73
+Cancellation rate %: 5.5
+Refund rate %: 3.1
+
+=== Revenue by city ===
+ city
+Mumbai       331427.0
+Bengaluru    305662.0
+Delhi        277035.0
+Hyderabad    267095.0
+Chennai      236431.0
+Pune         222804.0
+Kolkata      188662.0
+Name: revenue, dtype: float64
+
+=== Cuisine ===
+               orders   revenue    aov
+cuisine                              
+Pizza            556  335906.6  585.4
+Biryani          581  276823.6  453.6
+North Indian     617  252894.3  383.5
+Healthy          536  250995.2  444.4
+Chinese          573  211888.1  341.9
+Fast Food        614  204414.8  302.3
+South Indian     531  152178.4  255.1
+Desserts         562  144014.6  222.8
+
+=== Peak hours ===
+ order_hour
+20    679
+19    615
+13    580
+21    499
+Name: order_id, dtype: int64
+
+=== Delivery time: rain ===
+ is_raining
+No     32.0
+Yes    42.1
+Name: delivery_time_min, dtype: float64
+=== Delivery time: peak hour (13, 20, 21) ===
+ peak
+False    30.7
+True     38.8
+Name: delivery_time_min, dtype: float64
+=== Correlation ===
+                    distance_km  prep_time_min  delivery_time_min
+distance_km               1.00          -0.00               0.86
+prep_time_min            -0.00           1.00              -0.02
+delivery_time_min         0.86          -0.02               1.00
+
+=== Rating by delivery speed ===
+ delivery_speed
+Fast (<=30)       4.04
+Normal (31-45)    4.00
+Slow (>45)        2.60
+Name: customer_rating, dtype: float64
+
+=== Payment mix % ===
+ payment_method
+UPI                 44.5
+Cash on Delivery    17.5
+Credit Card         15.3
+Debit Card          12.4
+Wallet              10.3
+Name: count, dtype: float64
+
+=== Status % by city ===
+ order_status  Cancelled  Delivered  Refunded
+city                                        
+Bengaluru           5.8       91.0       3.2
+Chennai             5.8       91.2       3.0
+Delhi               5.1       91.5       3.4
+Hyderabad           5.7       91.5       2.7
+Kolkata             5.3       91.4       3.3
+Mumbai              6.4       90.4       3.3
+Pune                4.8       92.7       2.5
+
+=== Top 20% customers (234) contribute 37.1% of revenue ===
+Repeat customers (2+ orders): 90.9%
+
+Charts saved in images/
